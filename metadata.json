@@ -1,0 +1,6 @@
+{
+  "name": "CineCut",
+  "description": "Pro multi-track non-linear video editor for Android with frame-accurate timeline editing, color grading, transitions, titles, audio mixing, and hardware MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
